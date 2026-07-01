@@ -187,7 +187,7 @@ STAY STRONG...... ❤️
 </p>
 
 <h2>❤️ Happy Birthday Bhonduuuu ❤️</h2>
-<button id="catBtn">🐱 One Last Thing...</button>
+
 `;
 
 });
